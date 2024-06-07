@@ -21,3 +21,5 @@ El propósito de este proyecto es desarrollar un gestor de contraseñas (passwor
 - Objetivos: Juliana
 
 Fecha de Entrega: Miércoles 5 de junio 4:00PM . Objetivo debe estar dirigido a desarollar el gestor de contraseñas y el proposito debe ser dirigido a solocionar un problema
+
+Nota: 💯 
