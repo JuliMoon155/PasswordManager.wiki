@@ -1,1 +1,17 @@
-Punto
+### Tareas
+
+- Investigar metodologia XP (Roles artefactos Etc) 🍰  
+- ⛈️😣 de informacion relacionada a los diseños y patrones de contruccion de software para posterior seleccion y implementacion
+- Historias de usuario acorde a la entrega de requerimientos
+- Crear los criterios de aceptacion 🤓 
+- Opcional Muy Opcional Si se puede Muy magicos 🪄 Revisar las tareas de ingenieria
+
+### Pendientes S1
+
+- Correccion de los elemntos objetivos y propositos
+- Espesificar los requerimientos en paralelo a las tecnologias implicadas ademas agregarlos en formato de item al proyecto de Git
+
+Fecha de Entrega: 11/06/2024 🌎 
+
+🧼 
+
