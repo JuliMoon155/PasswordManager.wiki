@@ -16,6 +16,3 @@ Fecha de Entrega: 11/06/2024 🌎
 🧼 
 
 Fecha real: 17/06/2024 
-### Que hicimos?
-Tareas 1.2.3
-Pendientes 1.
