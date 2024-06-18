@@ -2,15 +2,15 @@
 
 **Delimitar requerimientos.**
 - Funcionales: Juan
-* generador de contraseñas                                           
-* Gestor de contraseñas(CRUD)                                        
-* conexion con dispositibo movil                                     
-* logeo y reconocimiento de cuentas                                  
-* cifrado de contraseñas  pre-almacenamiento en la base de datos     
-* Autentificacion Multifactor (Propia Movil-correo)                  
-* Permitir el proceso de compartir las contraseñas de una formasegura
-* Implementacion del modulo web atravez de una extencion             
-* desarollo de app movil     
+> * generador de contraseñas                                           
+> * Gestor de contraseñas(CRUD)                                        
+> * conexion con dispositibo movil                                     
+> * logeo y reconocimiento de cuentas                                  
+> * cifrado de contraseñas  pre-almacenamiento en la base de datos     
+> * Autentificacion Multifactor (Propia Movil-correo)                  
+> * Permitir el proceso de compartir las contraseñas de una formasegura
+> * Implementacion del modulo web atravez de una extencion             
+> * desarollo de app movil     
                                         
 - No funcionales y base de datos (borrador): Juliana
 
