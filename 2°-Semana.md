@@ -8,8 +8,8 @@
 
 ### Pendientes S1
 
-- Correccion de los elemntos objetivos y propositos
-- Espesificar los requerimientos en paralelo a las tecnologias implicadas ademas agregarlos en formato de item al proyecto de Git
+- Corrección de los elementos objetivos y propósitos
+- Especificar los requerimientos en paralelo a las tecnologías implicadas además agregarlos en formato de item al proyecto de Git
 
 Fecha de Entrega: 11/06/2024 🌎 
 
