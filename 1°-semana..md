@@ -28,6 +28,12 @@ Correcion: Abordar la problemática de la gestión insegura y complicada de cont
 - Objetivos: Juliana
 Desarrollar un gestor de contraseñas (password manager) que permita a los usuarios gestionar de manera segura sus contraseñas y acceder a ellas desde una plataforma tanto móvil como web.
 
+- Objetivos Específicos
+1. Definir claramente las necesidades y expectativas de los usuarios para el gestor de contraseñas.
+2. Diseñar la estructura general del gestor de contraseñas, incluyendo la organización de componentes, interfaz de usuario, flujos de datos y la interacción entre las plataformas móvil y web.
+3. Desarrollar las funcionalidades del gestor de contraseñas, contemplando un estructura de código limpio, bien documentado y robusto, siguiendo las mejores prácticas de programación y los estándares de seguridad establecidos.
+
+
 Fecha de Entrega: Miércoles 5 de junio 4:00PM . Objetivo debe estar dirigido a desarollar el gestor de contraseñas y el proposito debe ser dirigido a solocionar un problema
 
 Nota: 💯 
