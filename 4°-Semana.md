@@ -1,12 +1,12 @@
 ## Tareas 
--Poner nuestras partes en los archivos.
+- Poner nuestras partes en los archivos.
 
-####Juan
+#### Juan
 - Plantilla prese.
 - Tareas de ingeniería (HU 1-4)
 - Investigar FrameWorks para trabajar la pagina web.
 
-####Juliana
+#### Juliana
 - Diseño del documento.
 - Tareas de ingeniería (HU 5-8)
 - Entrevista OE 1.
