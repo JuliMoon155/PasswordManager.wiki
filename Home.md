@@ -5,6 +5,7 @@ Holaaa, bienvenidos a la documentación del PasswordManager.
 
 ***
 
+[Documentación Detallada](https://docs.google.com/document/d/1wSIVXX6jUht51QM9mrUz_g60kGaAO3Hj3V7cd3AqYB0/edit?usp=sharing)
 
 ## 1. Visión del Proyecto
 * Propósito del Proyecto: Una declaración clara del propósito del proyecto y el problema que pretende resolver.
