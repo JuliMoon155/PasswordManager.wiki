@@ -6,11 +6,11 @@ Holaaa, bienvenidos a la documentación del PasswordManager.
 ***
 
 
-### 1. Visión del Proyecto
+## 1. Visión del Proyecto
 * Propósito del Proyecto: Una declaración clara del propósito del proyecto y el problema que pretende resolver.
 * Objetivos y Metas: Definición de los objetivos a largo plazo y metas específicas del proyecto.
 
-### 2. Historias de Usuario
+## 2. Historias de Usuario
 * Descripción de Historias de Usuario: Una lista de historias de usuario, cada una con su descripción, criterios de aceptación, prioridad y estimación.
 * Formato: "Como [tipo de usuario], quiero [acción] para [beneficio]".
 
