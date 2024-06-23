@@ -1,5 +1,5 @@
 ## Tareas 
-- Poner los items en git. (lo pusimos mal 👊 😣 , no eran los requerimientos si nos las tareas de ingeniería, nos toca terminarlas y ahora si organizar el proyecto)
+- Poner los items en git. (lo pusimos mal 👊 😣 , no eran los requerimientos si nos las tareas de ingeniería, nos toca terminarlas y ahora si organizar el proyecto 👍 )
 - Hacer los casos de testeo de acuerdo también a las historias de usuario. (resulto que solo aplicaba para rfuncionales)
 
 ## Pendientes
