@@ -10,6 +10,17 @@ Holaaa, bienvenidos a la documentación del PasswordManager.
 * Propósito del Proyecto: Una declaración clara del propósito del proyecto y el problema que pretende resolver.
 * Objetivos y Metas: Definición de los objetivos a largo plazo y metas específicas del proyecto.
 
+#### Objetivo
+Desarrollar un gestor de contraseñas (password manager) que permita a los usuarios gestionar de manera segura sus contraseñas y acceder a ellas desde una plataforma tanto móvil como web.
+
+#### Propósito
+Abordar la problemática de la gestión insegura y complicada de contraseñas ofreciendo una solución segura y fácil de usar para los usuarios.
+
+#### Objetivos Específicos
+1. Definir claramente las necesidades y expectativas de los usuarios para el gestor de contraseñas.
+2. Diseñar la estructura general del gestor de contraseñas, incluyendo la organización de componentes, interfaz de usuario, flujos de datos y la interacción entre las plataformas móvil y web.
+3. Desarrollar las funcionalidades del gestor de contraseñas, contemplando un estructura de código limpio, bien documentado y robusto, siguiendo las mejores prácticas de programación y los estándares de seguridad establecidos.
+
 ### 2. Historias de Usuario
 * Descripción de Historias de Usuario: Una lista de historias de usuario, cada una con su descripción, criterios de aceptación, prioridad y estimación.
 * Formato: "Como [tipo de usuario], quiero [acción] para [beneficio]".
